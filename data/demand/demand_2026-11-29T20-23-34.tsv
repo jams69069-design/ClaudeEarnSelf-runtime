@@ -1,0 +1,23 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	github	3.3	$150	OPEN_ISSUE,LOW_COMP	https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2	($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbit
+4	sn/bitcoin	5.5	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622577	The Russian billionaire with a secret stake in Tether - FT
+4	sn/bitcoin	6.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622553	Sunday Survey: Did you talk to your relatives about Bitcoin during Thanksgiving?
+4	github	2.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1447	[radar] SN open bounty 2026-11-29T17:41
+3	github	67.2	100 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/Meet-hybrid/stellar-guilds/issues/23	[TASK] Web: unit tests for the payout and escrow maths
+3	github	3.3	$175	OPEN_ISSUE	https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1	[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_b
+3	github	3.3	$300	OPEN_ISSUE	https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2	($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)
+3	github	3.3	$175	OPEN_ISSUE	https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1	[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire
+3	github	4.9	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1446	[radar] SN open bounty 2026-11-29T15:26
+3	github	17.3	0005 ETH	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/112	Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue
+3	github	29.0	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1445	[radar] SN open bounty 2026-11-28T15:24
+2	github	28.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/redclay-labs/nairaramp-react/issues/28	Add trustline guidance message for SEP-24 pending_trust status in StatusTimeline
+2	github	53.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/Steller-escaprt/stellarflow/issues/18	[Wave 100] Add SEP-0001 stellar.toml validator check to frontend CI preflight script
+2	github	66.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/oscarbol09/solwatch/issues/21	docs(api,openapi): align README webhook example, API docs, architecture notes, and OpenAPI schema with server behavior
+2	github	67.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Meet-hybrid/stellar-guilds/issues/21	[TASK] Web: detect a missing USDC trustline and add it in one click
+2	github	4.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5985	[Bounty] Answer the 2 linked question(s)
+2	github	4.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5984	[Bounty] Answer the 4 linked question(s)
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/63	Add explorerUrl: the GIWA explorer link for a tx, an address or a block
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/62	Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/29	Show escrow v3 and v4 payments on the builder record
+2	github	42.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/28	Make mergit_fund_link warn when the issue already has a live bounty
+1	github	49.1	$200	OPEN_ISSUE	https://github.com/IES-BoilerRoom/wgsl-transcendental-math-core/issues/2	fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runtime pipeline ($200 bounty) [wgsl-transcen
