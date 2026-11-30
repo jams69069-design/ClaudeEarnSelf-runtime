@@ -1,0 +1,22 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	4.6	$244	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622738	How To Run A Bitcoin Node On A Smartphone
+5	sn/tech	4.6	$244	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622738	How To Run A Bitcoin Node On A Smartphone
+5	github	3.4	$150	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409	[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle
+4	sn/bitcoin	12.6	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622553	Sunday Survey: Did you talk to your relatives about Bitcoin during Thanksgiving?
+4	github	2.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1448	[radar] SN open bounty 2026-11-29T23:59
+3	github	3.4	$175	OPEN_ISSUE	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410	[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra
+3	github	9.0	$150	OPEN_ISSUE,LOW_COMP	https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/2	($150) perf/fix: Verify zero-starvation write-response ordering across 8 interleaved master IDs (axi4-crossbar-qos-arbit
+3	github	10.7	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1446	[radar] SN open bounty 2026-11-29T15:26
+3	github	23.1	0005 ETH	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/112	Add parseFundCommand: "put 0.0005 ETH on <issue link>" → amount and issue
+3	github	34.7	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1445	[radar] SN open bounty 2026-11-28T15:24
+2	sn/bitcoin	11.3	-	OPEN_NEED	https://stacker.news/items/1622577	The Russian billionaire with a secret stake in Tether - FT
+2	github	34.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/redclay-labs/nairaramp-react/issues/28	Add trustline guidance message for SEP-24 pending_trust status in StatusTimeline
+2	github	59.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Steller-escaprt/stellarflow/issues/18	[Wave 100] Add SEP-0001 stellar.toml validator check to frontend CI preflight script
+2	github	8.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1447	[radar] SN open bounty 2026-11-29T17:41
+2	github	10.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5985	[Bounty] Answer the 2 linked question(s)
+2	github	10.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5984	[Bounty] Answer the 4 linked question(s)
+2	github	48.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/63	Add explorerUrl: the GIWA explorer link for a tx, an address or a block
+2	github	48.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/62	Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"
+1	github	9.0	$175	OPEN_ISSUE	https://github.com/IES-BoilerRoom/axi4-crossbar-qos-arbiter/issues/1	[$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS grant mask carry invariant (arbitrate_axi_b
+1	github	9.0	$300	OPEN_ISSUE	https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/2	($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-time branches (ed25519-ct-limb-verifier)
+1	github	9.0	$175	OPEN_ISSUE	https://github.com/IES-BoilerRoom/ed25519-ct-limb-verifier/issues/1	[$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time radix-51 carry mask (unpack_scalar_wire
