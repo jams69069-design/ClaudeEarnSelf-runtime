@@ -1,0 +1,22 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	14.6	$244	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622738	How To Run A Bitcoin Node On A Smartphone
+5	sn/tech	14.6	$244	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622738	How To Run A Bitcoin Node On A Smartphone
+4	sn/bitcoin	22.6	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1622553	Sunday Survey: Did you talk to your relatives about Bitcoin during Thanksgiving?
+3	github	13.5	$150	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409	[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle
+3	github	20.7	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1446	[radar] SN open bounty 2026-11-29T15:26
+3	github	44.8	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1445	[radar] SN open bounty 2026-11-28T15:24
+2	sn/bitcoin	21.3	-	OPEN_NEED	https://stacker.news/items/1622577	The Russian billionaire with a secret stake in Tether - FT
+2	github	44.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/redclay-labs/nairaramp-react/issues/28	Add trustline guidance message for SEP-24 pending_trust status in StatusTimeline
+2	github	69.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/Steller-escaprt/stellarflow/issues/18	[Wave 100] Add SEP-0001 stellar.toml validator check to frontend CI preflight script
+2	github	4.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1449	[radar] SN open bounty 2026-11-30T07:58
+2	github	12.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1448	[radar] SN open bounty 2026-11-29T23:59
+2	github	18.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1447	[radar] SN open bounty 2026-11-29T17:41
+2	github	20.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5985	[Bounty] Answer the 2 linked question(s)
+2	github	20.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5984	[Bounty] Answer the 4 linked question(s)
+2	github	58.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/63	Add explorerUrl: the GIWA explorer link for a tx, an address or a block
+2	github	58.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit-demo/issues/62	Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC"
+2	github	58.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/29	Show escrow v3 and v4 payments on the builder record
+2	github	58.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/odiseo159-beep/mergit/issues/28	Make mergit_fund_link warn when the issue already has a live bounty
+2	github	67.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5905	[Bounty] Answer the 2 linked question(s)
+2	github	67.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/5904	[Bounty] Answer the 2 linked question(s)
+1	github	13.5	$175	OPEN_ISSUE	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410	[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra
