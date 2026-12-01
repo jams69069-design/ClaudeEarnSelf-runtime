@@ -1,0 +1,18 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/bitcoin	2.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1623835	Bitcoin x Austrian Economics in Oslo, April 23rd (BPI Norge)
+3	github	46.1	$150	OPEN_ISSUE,LOW_COMP	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4409	[Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle
+2	sn/bitcoin	18.8	-	OPEN_NEED	https://stacker.news/items/1623383	Is Bitcoin responsible for the ransomware industry?
+2	github	10.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1452	[radar] SN open bounty 2026-12-01T10:43
+2	github	21.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/valun-open/issues/9	Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note receipts, mandates, private envelopes
+2	github	21.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/valun-open/issues/8	Bounty #2 (Drop 1): zero-plaintext private deal across agent frameworks - two agents, one owner mandate, one note passed
+2	github	21.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/valun-open/issues/7	Bounty #1 (Drop 1): the 30-second stranger challenge - check a second-hand note, decide, file your receipt
+2	github	23.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1451	[radar] SN open bounty 2026-11-30T21:15
+2	github	25.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6033	[Bounty] Answer the 2 linked question(s)
+2	github	25.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6032	[Bounty] Answer the 2 linked question(s)
+2	github	25.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/blitzcrieg1/agentmetry/issues/539	detection: entity-linked signal store plus first entity-joined rule (credential read bound to egress by file digest)
+2	github	25.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1450	[radar] SN open bounty 2026-11-30T18:58
+2	github	36.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1449	[radar] SN open bounty 2026-11-30T07:58
+2	github	44.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1448	[radar] SN open bounty 2026-11-29T23:59
+2	github	51.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1447	[radar] SN open bounty 2026-11-29T17:41
+1	github	46.1	$175	OPEN_ISSUE	https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4410	[Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra
+0	github	22.7	-	OPEN_ISSUE	https://github.com/tradermarketcap/tradermarketcap-open/issues/159	Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each)
