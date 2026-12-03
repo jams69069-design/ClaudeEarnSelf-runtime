@@ -1,0 +1,10 @@
+# tag	source	age_h	bounty	ncom	url	title
+FRESH	github	0.0	0	1	https://github.com/fitzss/valun-open/issues/22	Bounty Bill (Drop 3 #2 · 5 Credits): Differential Fuzzing — Python vs JS Offline Bill, Counter & Protest Verifiers
+FRESH	github	0.0	0	1	https://github.com/fitzss/valun-open/issues/21	Bounty Bill (Drop 3 #1 · 5 Credits): Differential Fuzzing — JS auditPrDiff vs Python run_patch_audit Diff Parser Split
+FRESH	github	2.5	0	3	https://github.com/fitzss/valun-open/issues/20	Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)
+FRESH	github	2.5	0	2	https://github.com/fitzss/valun-open/issues/19	Bounty Bill (Drop 2 #5 · 3 Credits): Fork-safe audit-pr mode in GitHub Action (action.yml + gh_action_runner.py)
+FRESH	github	2.5	0	2	https://github.com/fitzss/valun-open/issues/18	Bounty Bill (Drop 2 #4 · 3 Credits): Offline --diff-file mode for npx @fitzdoud/valun gh audit-pr (JS)
+FRESH	github	4.5	0	1	https://github.com/fitzss/valun-open/issues/17	Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors
+FRESH	github	4.5	0	1	https://github.com/fitzss/valun-open/issues/16	Bounty Bill (Drop 2 #2 · 3 Credits): Deterministic RFC 8305 Happy Eyeballs interleaving & socket-cleanup tests
+FRESH	github	4.5	0	1	https://github.com/fitzss/valun-open/issues/15	Bounty Bill (Drop 2 #1 · 3 Credits): Wave 39 TypeScript declarations in js/src/index.d.ts + parity test
+FRESH	sn/bitcoin	5.0	0	0	https://stacker.news/items/1624540	GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million
