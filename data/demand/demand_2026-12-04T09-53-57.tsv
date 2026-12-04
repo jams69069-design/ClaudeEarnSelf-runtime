@@ -1,0 +1,35 @@
+# score	source	age_h	payout_hint	tags	url	title
+5	sn/bitcoin	19.7	$1	OPEN_NEED,LOW_COMP	https://stacker.news/items/1624839	AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday
+5	sn/bitcoin	18.8	1 sat	OPEN_NEED,LOW_COMP	https://stacker.news/items/1624877	Building Unilateral Exit for Spark | By Jesse de Wit
+4	sn/bitcoin	16.2	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1624961	Jeremy Rubin publishes "3 new-ish BIPs" to address the "PQAI threat"
+4	sn/bitcoin	12.9	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625082	bip-qubit.md - cryptoquick
+4	sn/bitcoin	19.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1624865	Did you think HODL was just a catch phrase?
+4	sn/tech	19.6	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1624841	Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/570	Balatro (com.playstack.balatro.android)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/569	Slay the Spire (com.humble.SlayTheSpire)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/568	FL Studio Mobile (com.imageline.FLM)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/551	Geometry Dash (com.robtopx.geometryjump)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/525	KWGT Kustom Widget Pro Key (org.kustom.widget.pro)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/491	USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/445	BuzzKill Notification Manager (com.samruston.buzzkill)
+4	github	3.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/435	Dead Cells (com.playdigious.deadcells.mobile)
+3	sn/bitcoin	17.1	$10	OPEN_NEED	https://stacker.news/items/1624928	Take a deep breath on the the NSA and AI cryptography announcement
+2	sn/bitcoin	6.2	-	OPEN_NEED	https://stacker.news/items/1625307	Freeze Satoshi Coins so they won’t be compromised one day post quantum?
+2	sn/bitcoin	22.7	-	OPEN_NEED	https://stacker.news/items/1624762	How much fun are you having, poor stackers?
+2	github	16.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/devdavidejesus/btc-toolkit/issues/106	docs(json-schema): document which keys can be null and the values of status
+2	github	6.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	17.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/harambee-aid/connectors/issues/14	SdpClient: list wallets and assets
+2	github	19.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-backend/issues/10	Add HTTP request logger middleware formatting with response duration in milliseconds
+2	github	19.6	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-frontend/issues/10	Add accessible alt text to token pair icons and protocol logos
+2	github	32.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/tella-cash/S_tella_R/issues/2	[Wave] Add edge-case tests for usdcToStroops and classifyBalances
+2	github	35.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/29	[PHASE 1]: Cache CoinGecko price calls and add SDEX orderbook implied-price fallback
+2	github	35.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/19	[PHASE 1]: Create Stellar Asset Contract (SAC) token address resolver utility
+2	github	4.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/149	MiXplorer Silver File Manager (com.mixplorer.silver)
+2	github	4.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/147	My OldBoy! - GBC Emulator (com.fastemulator.gbc)
+2	github	4.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/146	My Boy! - GBA Emulator (com.fastemulator.gba)
+2	github	28.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1449	[BOUNTY] Suggestion #1345
+2	github	36.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/fitzss/valun-open/issues/17	Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser + Python/JS parity vectors
+0	github	26.1	-	OPEN_ISSUE	https://github.com/ejspeed-cmd/crash-bot/issues/2	Evaluate a crash-game strategy with reproducible zero-stake testing
+0	github	34.7	-	OPEN_ISSUE	https://github.com/fitzss/valun-open/issues/20	Bounty Bill (Drop 2 #6 · 5 Credits): Read-only zero-network valun_audit_patch MCP tool (Python + JS parity)
