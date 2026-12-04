@@ -1,0 +1,32 @@
+# score	source	age_h	payout_hint	tags	url	title
+6	sn/bitcoin	2.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625618	I am not leaving. Who is still in the fight?
+4	sn/bitcoin	4.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625523	QUANTUM PANIC: AI crypto-apocalypse warnings — what’s FACT vs. FUD?
+4	sn/bitcoin	6.1	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625468	Why do so many Bitcoiners wait for disaster instead of building the future?
+4	github	3.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6212	[Bounty] Answer the 2 linked question(s)
+4	github	3.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6211	[Bounty] Answer the 2 linked question(s)
+4	github	3.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6210	[Bounty] Answer the 3 linked question(s)
+3	sn/bitcoin	5.9	$50	OPEN_NEED	https://stacker.news/items/1625474	Why is Fud Irresistible?
+3	github	4.3	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1454	[radar] SN open bounty 2026-12-04T14:40
+2	sn/bitcoin	15.2	-	OPEN_NEED	https://stacker.news/items/1625307	Freeze Satoshi Coins so they won’t be compromised one day post quantum?
+2	github	25.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/devdavidejesus/btc-toolkit/issues/106	docs(json-schema): document which keys can be null and the values of status
+2	github	4.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
+2	github	15.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	22.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	22.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	26.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/harambee-aid/connectors/issues/14	SdpClient: list wallets and assets
+2	github	28.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-backend/issues/10	Add HTTP request logger middleware formatting with response duration in milliseconds
+2	github	28.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-frontend/issues/10	Add accessible alt text to token pair icons and protocol logos
+2	github	41.4	-	OPEN_ISSUE,LOW_COMP	https://github.com/tella-cash/S_tella_R/issues/2	[Wave] Add edge-case tests for usdcToStroops and classifyBalances
+2	github	44.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/29	[PHASE 1]: Cache CoinGecko price calls and add SDEX orderbook implied-price fallback
+2	github	44.2	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/19	[PHASE 1]: Create Stellar Asset Contract (SAC) token address resolver utility
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/570	Balatro (com.playstack.balatro.android)
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/569	Slay the Spire (com.humble.SlayTheSpire)
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/568	FL Studio Mobile (com.imageline.FLM)
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/551	Geometry Dash (com.robtopx.geometryjump)
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/525	KWGT Kustom Widget Pro Key (org.kustom.widget.pro)
+2	github	12.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/491	USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/445	BuzzKill Notification Manager (com.samruston.buzzkill)
+2	github	13.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/435	Dead Cells (com.playdigious.deadcells.mobile)
+2	github	13.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/149	MiXplorer Silver File Manager (com.mixplorer.silver)
+2	github	13.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/147	My OldBoy! - GBC Emulator (com.fastemulator.gbc)
+2	github	13.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/146	My Boy! - GBA Emulator (com.fastemulator.gba)
