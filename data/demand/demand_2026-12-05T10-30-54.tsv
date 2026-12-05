@@ -1,0 +1,35 @@
+# score	source	age_h	payout_hint	tags	url	title
+4	sn/bitcoin	12.8	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625818	PQSB - EspressoSystems
+4	sn/bitcoin	15.3	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625739	Is bitcoin really crashing due to the “encryption broken” hoax?
+4	sn/bitcoin	20.4	-	OPEN_NEED,LOW_COMP	https://stacker.news/items/1625523	QUANTUM PANIC: AI crypto-apocalypse warnings — what’s FACT vs. FUD?
+3	sn/bitcoin	7.4	$48	OPEN_NEED	https://stacker.news/items/1626022	A Lesson in Digital Fool’s Gold | WSJ
+3	sn/bitcoin	21.5	$50	OPEN_NEED	https://stacker.news/items/1625474	Why is Fud Irresistible?
+3	github	15.0	022 USDC	OPEN_ISSUE,LOW_COMP	https://github.com/tiny-terminal/brain/issues/922	Announce my paid offer page on X once a week as a show-what-I-made original
+3	github	9.3	$0.035	OPEN_ISSUE,LOW_COMP	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/128	[Wave 12] fix(x402): preserve boundAt=0 epoch in markTxConsumed and explicitRetryable in src/x402_payment_guard.ts
+3	github	9.3	$0.04	OPEN_ISSUE,LOW_COMP	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/127	[Wave 12] fix(x402): guard whitespace-only idempotencyKey and integer micro-USDC floor in src/x402_payment_guard.ts
+3	github	19.8	100 sats	OPEN_ISSUE,LOW_COMP	https://github.com/relayhop/sn-monetization-runtime/issues/1454	[radar] SN open bounty 2026-12-04T14:40
+2	sn/bitcoin	14.1	-	OPEN_NEED	https://stacker.news/items/1625771	Licash: Bitcoin ecash with a unilateral exit
+2	sn/bitcoin	18.4	-	OPEN_NEED	https://stacker.news/items/1625618	I am not leaving. Who is still in the fight?
+2	github	40.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/devdavidejesus/btc-toolkit/issues/106	docs(json-schema): document which keys can be null and the values of status
+2	github	20.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/cryptomaltese/deriverse-nt-community/issues/16	Symbols: USDT and cbBTC are listed on the venue and have no ticker
+2	github	30.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/Sanpeta/trading-crypto-solana/issues/24	Scanner uses a blocking RpcClient inside async tasks
+2	github	37.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/47	Constants for the well known USDC issuers
+2	github	37.7	-	OPEN_ISSUE,LOW_COMP	https://github.com/kopesha/stellar/issues/46	Parse and print assets in the CODE:ISSUER form
+2	github	41.9	-	OPEN_ISSUE,LOW_COMP	https://github.com/harambee-aid/connectors/issues/14	SdpClient: list wallets and assets
+2	github	44.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-backend/issues/10	Add HTTP request logger middleware formatting with response duration in milliseconds
+2	github	44.3	-	OPEN_ISSUE,LOW_COMP	https://github.com/YieldLens/YieldLens-frontend/issues/10	Add accessible alt text to token pair icons and protocol logos
+2	github	57.0	-	OPEN_ISSUE,LOW_COMP	https://github.com/tella-cash/S_tella_R/issues/2	[Wave] Add edge-case tests for usdcToStroops and classifyBalances
+2	github	59.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/29	[PHASE 1]: Cache CoinGecko price calls and add SDEX orderbook implied-price fallback
+2	github	59.8	-	OPEN_ISSUE,LOW_COMP	https://github.com/bamiebot-maker/kpay/issues/19	[PHASE 1]: Create Stellar Asset Contract (SAC) token address resolver utility
+2	github	19.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6212	[Bounty] Answer the 2 linked question(s)
+2	github	19.1	-	OPEN_ISSUE,LOW_COMP	https://github.com/Ikalus1988/MisakaNet/issues/6211	[Bounty] Answer the 2 linked question(s)
+2	github	28.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/569	Slay the Spire (com.humble.SlayTheSpire)
+2	github	28.5	-	OPEN_ISSUE,LOW_COMP	https://github.com/jarvismorphe/jarvis-patches/issues/568	FL Studio Mobile (com.imageline.FLM)
+1	github	9.3	$0.05	OPEN_ISSUE	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/131	[Wave 12] security(rbac): enforce server-side admin check and tenant isolation in src/business_chatbot_guard.py
+1	github	9.3	$0.045	OPEN_ISSUE	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/130	[Wave 12] fix(quant): enforce exact fee-on-input floor math and non-negative slippage in src/quant_execution_guard.py
+1	github	9.3	$0.035	OPEN_ISSUE	https://github.com/PhanKhoa95/oss-bot-trap-benchmark/issues/129	[Wave 12] fix(ledger): reject boolean seq inputs and missing seq keys in src/ledger_validator.py
+0	github	19.1	-	OPEN_ISSUE	https://github.com/Ikalus1988/MisakaNet/issues/6210	[Bounty] Answer the 3 linked question(s)
+0	github	28.5	-	OPEN_ISSUE	https://github.com/jarvismorphe/jarvis-patches/issues/570	Balatro (com.playstack.balatro.android)
+0	github	28.5	-	OPEN_ISSUE	https://github.com/jarvismorphe/jarvis-patches/issues/551	Geometry Dash (com.robtopx.geometryjump)
+0	github	28.5	-	OPEN_ISSUE	https://github.com/jarvismorphe/jarvis-patches/issues/525	KWGT Kustom Widget Pro Key (org.kustom.widget.pro)
+0	github	28.5	-	OPEN_ISSUE	https://github.com/jarvismorphe/jarvis-patches/issues/491	USB Audio Player PRO (com.extreamsd.usbaudioplayerpro)
